@@ -1,0 +1,445 @@
+@import "tailwindcss";
+
+
+/* =========================================================
+   ROOT VARIABLES
+========================================================= */
+
+:root {
+
+    --text: #475569;
+
+    --text-h: #0f172a;
+
+    --bg: #f8fafc;
+
+    --surface: #ffffff;
+
+    --border: #e2e8f0;
+
+    --primary: #2563eb;
+
+    --primary-hover: #1d4ed8;
+
+    --primary-light: #eff6ff;
+
+    --success: #16a34a;
+
+    --success-light: #f0fdf4;
+
+    --warning: #d97706;
+
+    --warning-light: #fffbeb;
+
+    --danger: #dc2626;
+
+    --danger-light: #fef2f2;
+
+    --shadow:
+        0 4px 6px -1px rgba(0, 0, 0, 0.06),
+        0 2px 4px -2px rgba(0, 0, 0, 0.04);
+
+    --shadow-lg:
+        0 10px 25px -5px rgba(0, 0, 0, 0.08),
+        0 8px 10px -6px rgba(0, 0, 0, 0.04);
+
+    --sans:
+        Inter,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Helvetica,
+        Arial,
+        sans-serif;
+
+    --heading:
+        Inter,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Helvetica,
+        Arial,
+        sans-serif;
+
+    --mono:
+        ui-monospace,
+        SFMono-Regular,
+        Consolas,
+        "Liberation Mono",
+        monospace;
+
+    font-family: var(--sans);
+
+    font-size: 16px;
+
+    line-height: 1.5;
+
+    font-weight: 400;
+
+    color: var(--text);
+
+    background: var(--bg);
+
+    font-synthesis: none;
+
+    text-rendering: optimizeLegibility;
+
+    -webkit-font-smoothing: antialiased;
+
+    -moz-osx-font-smoothing: grayscale;
+
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+*,
+*::before,
+*::after {
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    margin: 0;
+
+    padding: 0;
+
+    min-height: 100%;
+
+}
+
+
+body {
+
+    margin: 0;
+
+    padding: 0;
+
+    min-width: 320px;
+
+    min-height: 100vh;
+
+    background: var(--bg);
+
+    color: var(--text);
+
+    font-family: var(--sans);
+
+}
+
+
+/* =========================================================
+   ROOT
+========================================================= */
+
+#root {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    margin: 0;
+
+    padding: 0;
+
+    text-align: left;
+
+}
+
+
+/* =========================================================
+   HEADINGS
+========================================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+
+    margin: 0;
+
+    font-family: var(--heading);
+
+    color: var(--text-h);
+
+    font-weight: 600;
+
+}
+
+
+h1 {
+
+    font-size: 32px;
+
+    line-height: 1.2;
+
+    letter-spacing: -0.5px;
+
+}
+
+
+h2 {
+
+    font-size: 24px;
+
+    line-height: 1.3;
+
+}
+
+
+h3 {
+
+    font-size: 20px;
+
+    line-height: 1.4;
+
+}
+
+
+h4 {
+
+    font-size: 18px;
+
+}
+
+
+p {
+
+    margin: 0;
+
+}
+
+
+/* =========================================================
+   LINKS
+========================================================= */
+
+a {
+
+    color: inherit;
+
+    text-decoration: none;
+
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+button {
+
+    font-family: inherit;
+
+}
+
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+input,
+textarea,
+select {
+
+    font-family: inherit;
+
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+table {
+
+    border-collapse: collapse;
+
+    border-spacing: 0;
+
+}
+
+
+/* =========================================================
+   IMAGES
+========================================================= */
+
+img {
+
+    max-width: 100%;
+
+    display: block;
+
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+
+    width: 8px;
+
+    height: 8px;
+
+}
+
+
+::-webkit-scrollbar-track {
+
+    background: #f1f5f9;
+
+}
+
+
+::-webkit-scrollbar-thumb {
+
+    background: #cbd5e1;
+
+    border-radius: 999px;
+
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #94a3b8;
+
+}
+
+
+/* =========================================================
+   SELECTION
+========================================================= */
+
+::selection {
+
+    background: #dbeafe;
+
+    color: #1e3a8a;
+
+}
+
+
+/* =========================================================
+   CODE
+========================================================= */
+
+code,
+.counter {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    font-family: var(--mono);
+
+    color: var(--text-h);
+
+    border-radius: 4px;
+
+}
+
+
+code {
+
+    padding: 4px 8px;
+
+    font-size: 14px;
+
+    line-height: 1.35;
+
+    background: #f1f5f9;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1024px) {
+
+    h1 {
+
+        font-size: 28px;
+
+    }
+
+    h2 {
+
+        font-size: 22px;
+
+    }
+
+}
+
+
+@media (max-width: 640px) {
+
+    :root {
+
+        font-size: 15px;
+
+    }
+
+
+    h1 {
+
+        font-size: 24px;
+
+    }
+
+
+    h2 {
+
+        font-size: 20px;
+
+    }
+
+}
+
+
+/* =========================================================
+   FOCUS
+========================================================= */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+
+    outline: 2px solid #2563eb;
+
+    outline-offset: 2px;
+
+}
+
+
+/* =========================================================
+   REMOVE DARK MODE OVERRIDE
+========================================================= */
+
+/*
+   Do NOT use:
+
+   @media (prefers-color-scheme: dark)
+
+   for this application.
+
+   The Minavi dashboard uses an explicit light UI.
+*/
